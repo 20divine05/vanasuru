@@ -25,7 +25,7 @@ export function BillInvoiceModal({ booking, isOpen, onClose }: BillInvoiceModalP
   const propertyInfo = PROPERTIES[propertyKey] || {
     name: "VANASURU Resorts",
     address: "Vanasuru, 227/9, CFTRI layout, Bogadi 2nd Stage, Bogadi, Mysuru, Karnataka 570022",
-    phone: "+91 78991 79979",
+    phone: "+91 78991 79919",
     email: "vanasurumys@gmail.com",
   };
 

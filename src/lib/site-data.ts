@@ -1,8 +1,8 @@
 export const BRAND = {
   name: "VANASURU",
   tagline: "",
-  phoneDisplay: "+91 78991 79979",
-  phoneWhatsapp: "917899179979",
+  phoneDisplay: "+91 78991 79919",
+  phoneWhatsapp: "917899179919",
   emailMysore: "vanasurumys@gmail.com",
   emailMahadevapura: "vanasurumys@gmail.com",
 };
@@ -49,7 +49,7 @@ export const PROPERTIES: Record<PropertyKey, PropertyInfo> = {
     name: "VANASURU Silverleaf",
     location: "Mysuru, Karnataka",
     address: "Vanasuru, 227/9, CFTRI layout, Bogadi 2nd Stage, Bogadi, Mysuru, Karnataka 570022",
-    phone: "+91 78991 79979",
+    phone: "+91 78991 79919",
     email: "vanasurumys@gmail.com",
     tagline: "A serene nature retreat wrapped in gardens and gentle mornings.",
     intro:
@@ -75,7 +75,7 @@ export const PROPERTIES: Record<PropertyKey, PropertyInfo> = {
     name: "VANASURU Village",
     location: "Mahadevapura, Mysuru",
     address: "Mahadevapura, Mysuru, Karnataka 571438 (12.3993043, 76.7884710)",
-    phone: "+91 78991 79979",
+    phone: "+91 78991 79919",
     email: "vanasurumys@gmail.com",
     tagline: "Modern luxury for business, celebrations, and the city's finer moments.",
     intro:
